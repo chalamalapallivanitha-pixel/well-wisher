@@ -1,0 +1,6 @@
+{
+  "name": "RoadGuard — Smart Accident Detection",
+  "description": "AI-based roadside accident detection and emergency response dashboard with live alerts, camera mapping, human verification, and simulated dispatch.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
